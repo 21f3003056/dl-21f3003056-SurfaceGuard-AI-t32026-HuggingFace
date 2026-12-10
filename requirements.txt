@@ -1,0 +1,8 @@
+gradio>=4.44,<6
+numpy<2
+Pillow>=10.0
+opencv-python-headless>=4.8
+torch>=2.2
+torchvision>=0.17
+segmentation-models-pytorch==0.3.4
+timm>=0.9.7
